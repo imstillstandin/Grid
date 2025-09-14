@@ -1,0 +1,27 @@
+[exchange]
+name = "${EXCHANGE}"
+api_key = "${API_KEY}"
+api_secret = "${API_SECRET}"
+api_password = "${API_PASSWORD}"
+sandbox = "${SANDBOX}"
+
+[strategy]
+symbol = "${SYMBOL}"
+timeframe = "${TIMEFRAME}"
+
+grid_lower = "${GRID_LOWER}"
+grid_upper = "${GRID_UPPER}"
+levels = "${GRID_LEVELS}"
+order_size = "${ORDER_SIZE}"
+order_size_in_base = "${ORDER_SIZE_IN_BASE}"
+
+taker_only = "${TAKER_ONLY}"
+
+[risk]
+max_open_orders = "${MAX_OPEN_ORDERS}"
+max_notional_per_side = "${MAX_NOTIONAL_PER_SIDE}"
+
+[run]
+paper = "${PAPER}"
+poll_seconds = "${POLL_SECONDS}"
+log_level = "${LOG_LEVEL}"

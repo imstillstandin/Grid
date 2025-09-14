@@ -1,0 +1,1 @@
+print("Grid bot scaffold is ready. Fill in your trading logic here!")
